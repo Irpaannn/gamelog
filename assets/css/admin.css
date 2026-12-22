@@ -1,0 +1,208 @@
+/* GameLog — Admin Panel Styles */
+
+.gl-admin-body {
+  background: var(--gl-bg);
+  min-height: 100vh;
+}
+
+.gl-admin-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+.gl-admin-sidebar {
+  width: 238px;
+  flex-shrink: 0;
+  background: #0f0f0e;
+  border-right: 1px solid var(--gl-border);
+  display: flex;
+  flex-direction: column;
+  padding: 1.15rem 0.85rem;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  z-index: 1045;
+  transition: transform 0.2s ease;
+}
+
+.gl-admin-brand-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.15rem 0.45rem 1.2rem;
+  margin-bottom: 0.6rem;
+  border-bottom: 1px solid var(--gl-border);
+}
+
+.gl-admin-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--gl-accent);
+  background: var(--gl-accent-soft);
+  padding: 0.2rem 0.45rem;
+  border-radius: 5px;
+}
+
+.gl-admin-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  flex: 1;
+}
+
+.gl-admin-link {
+  display: flex;
+  align-items: center;
+  gap: 0.68rem;
+  padding: 0.56rem 0.75rem;
+  border-radius: 8px;
+  color: var(--gl-text-muted);
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.gl-admin-link i {
+  font-size: 1rem;
+  width: 1.2rem;
+  text-align: center;
+}
+
+.gl-admin-link:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--gl-text);
+}
+
+.gl-admin-link.active {
+  background: var(--gl-accent-soft);
+  color: var(--gl-accent);
+  font-weight: 600;
+}
+
+.gl-admin-sidebar-footer {
+  padding-top: 0.8rem;
+  margin-top: 0.8rem;
+  border-top: 1px solid var(--gl-border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.gl-admin-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.gl-admin-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1.6rem;
+  border-bottom: 1px solid var(--gl-border);
+  background: rgba(18, 18, 17, 0.92);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+}
+
+.gl-admin-content {
+  padding: 1.6rem;
+  flex: 1;
+}
+
+.gl-stat-card {
+  background: var(--gl-surface);
+  border: 1px solid var(--gl-border);
+  border-radius: var(--gl-radius);
+  padding: 1.1rem 1.2rem;
+}
+
+.gl-stat-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--gl-text-muted);
+  margin-bottom: 0.35rem;
+}
+
+.gl-stat-value {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: var(--gl-text);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.gl-thumb-cover {
+  width: 44px;
+  height: 58px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--gl-border);
+  background: var(--gl-surface-hover);
+}
+
+.gl-cover-preview {
+  width: 150px;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 9px;
+  border: 1px solid var(--gl-border-strong);
+  background: var(--gl-surface-hover);
+}
+
+.gl-rawg-cover {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--gl-border);
+  background: var(--gl-surface-hover);
+}
+
+.gl-rawg-cover-empty {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  border: 1px dashed var(--gl-border-strong);
+  background: var(--gl-bg-elevated);
+  color: var(--gl-text-subtle);
+  font-size: 0.82rem;
+}
+
+.gl-sidebar-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.58);
+  z-index: 1040;
+}
+
+@media (max-width: 991.98px) {
+  .gl-admin-sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    transform: translateX(-100%);
+  }
+  .gl-admin-sidebar.open {
+    transform: translateX(0);
+  }
+  .gl-sidebar-backdrop.open {
+    display: block;
+  }
+  .gl-admin-topbar {
+    padding: 0.8rem 1.05rem;
+  }
+  .gl-admin-content {
+    padding: 1.15rem 1rem;
+  }
+}
