@@ -202,7 +202,7 @@ Dokumentasi pengujian menggunakan metode Black-Box Testing.
 
 ## Pengembang
 
-**Irfan** ([@irpaann](https://github.com/Irpaannn/))
+**Irfan** ([@irpaannn](https://github.com/Irpaannn/))
 
 Asisten AI dipakai sebagai alat bantu dalam menulis kode, dokumentasi, dan skrip uji. Ide, keputusan desain, dan pemeriksaan hasil dilakukan oleh pembuat.
 
