@@ -102,7 +102,7 @@ Database menggunakan Primary Key dan Foreign Key untuk menghubungkan data antar-
 
 File ekspor database:
 
-- `database/gamelog_db.sql` — (Akan ditambahkan).
+-[Database GameLog](https://github.com/Irpaannn/gamelog/blob/main/database/gamelog_db.sql)
 
 ## Struktur Folder
 
