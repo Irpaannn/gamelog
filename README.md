@@ -42,28 +42,16 @@ Melalui GameLog, pengguna dapat **menjelajahi** berbagai game, **mencari** game 
 ## Cara Menjalankan (XAMPP)
 
 1. **Persiapan**: pastikan XAMPP dan Visual Studio Code sudah terpasang.
-<<<<<<< HEAD
-2. **Salin Proyek**: letakkan folder proyek ke dalam direktori `htdocs` XAMPP, misalnya `htdocs/gamelograwg`.
-=======
 2. **Salin Proyek**: letakkan folder proyek ke dalam direktori `htdocs` XAMPP, misalnya `htdocs/gamelog`.
->>>>>>> 0f71e59 (Update GameLog documentation and files)
 3. **Nyalakan Server**: aktifkan Apache dan MySQL melalui XAMPP Control Panel.
 4. **Buat Database**: buka phpMyAdmin melalui `http://localhost/phpmyadmin`.
 5. **Impor Database**: buat database bernama `gamelog_db`, lalu pilih menu Import dan masukkan file `database/gamelog_db.sql`.
 6. **Konfigurasi Database**: sesuaikan pengaturan koneksi database pada file konfigurasi di folder `config/` dengan pengaturan MySQL lokal.
-<<<<<<< HEAD
-7. **Konfigurasi RAWG API**: Buat file `config/rawg.local.php` untuk menyimpan API Key RAWG milik sendiri. API Key tidak disertakan dalam repository GitHub demi keamanan.
-8. **Jalankan Website**: buka browser dan akses:
-
-   ```text
-   http://localhost/gamelograwg/
-=======
 7. **Konfigurasi RAWG API**: Buat file `config/rawg.local.php` untuk menyimpan API Key RAWG milik sendiri.
 8. **Jalankan Website**: buka browser dan akses:
 
    ```text
    http://localhost/gamelog/
->>>>>>> 0f71e59 (Update GameLog documentation and files)
    ```
 
    Sesuaikan alamat dengan nama folder proyek yang digunakan.
@@ -78,11 +66,7 @@ Melalui GameLog, pengguna dapat **menjelajahi** berbagai game, **mencari** game 
 | citra | `citra@gamelog.local` | `User123!` | User |
 | dina | `dina@gamelog.local` | `User123!` | User |
 
-<<<<<<< HEAD
-> Akun demo digunakan untuk keperluan pengujian aplikasi secara lokal. Pastikan password sesuai dengan data akun yang tersimpan di database.
-=======
 > Akun demo digunakan untuk keperluan pengujian aplikasi secara lokal.
->>>>>>> 0f71e59 (Update GameLog documentation and files)
 
 ## Data Game
 
@@ -116,40 +100,11 @@ Tabel utama yang digunakan:
 
 Database menggunakan Primary Key dan Foreign Key untuk menghubungkan data antar-tabel.
 
-<<<<<<< HEAD
-File ekspor database:
-
--[Database GameLog](https://github.com/Irpaannn/gamelog/blob/main/database/gamelog_db.sql)
-=======
 File ekspor database: [Database GameLog](database/gamelog_db.sql)
->>>>>>> 0f71e59 (Update GameLog documentation and files)
 
 ## Struktur Folder
 
 ```text
-<<<<<<< HEAD
-gamelograwg/
-├── admin/              Halaman administrasi
-│   ├── games/
-│   ├── genres/
-│   ├── platforms/
-│   └── reviews/
-│
-├── assets/             File CSS, JavaScript, dan gambar
-├── config/             Konfigurasi database dan API
-├── includes/           Komponen dan fungsi pendukung
-├── pages/              Halaman pengguna
-├── database/           File ekspor database
-├── docs/               Dokumentasi proyek
-│   └── images/         Screenshot aplikasi
-├── index.php           Halaman utama
-├── login.php           Halaman login
-├── register.php        Halaman registrasi
-└── README.md           Dokumentasi repository
-```
-
-*Struktur folder di atas merupakan gambaran umum. Penyesuaian akan dilakukan mengikuti struktur akhir repository.*
-=======
 gamelog/
 │
 ├── actions/                     # Pemroses aksi (tambah, edit, hapus, rating, review)
@@ -168,7 +123,6 @@ gamelog/
 └── README.md                    # Panduan dan dokumentasi proyek
 ```
 
->>>>>>> 0f71e59 (Update GameLog documentation and files)
 
 ## Keamanan Dasar
 
@@ -192,11 +146,7 @@ Aspek pengujian meliputi:
 - CRUD data game, genre, dan platform.
 - Moderasi ulasan oleh admin.
 
-<<<<<<< HEAD
-**Dokumen dan hasil pengujian lengkap:** (Akan dilengkapi).
-=======
 **Dokumen dan hasil pengujian lengkap:** [Laporan Dokumentasi](docs/laporan_dokumentasi.pdf)
->>>>>>> 0f71e59 (Update GameLog documentation and files)
 
 ## Dokumentasi
 
@@ -204,48 +154,6 @@ Bagian ini berisi dokumentasi proses perancangan, pengembangan, dan pengujian ap
 
 ### 1. Tampilan Aplikasi
 
-<<<<<<< HEAD
-Screenshot halaman aplikasi akan ditambahkan di bagian ini.
-
-| Halaman | Dokumentasi |
-|---|---|
-| Halaman Utama | (Akan dilengkapi) |
-| Halaman Katalog Game | (Akan dilengkapi) |
-| Halaman Detail Game | (Akan dilengkapi) |
-| Halaman Login dan Registrasi | (Akan dilengkapi) |
-| Halaman Dashboard Admin | (Akan dilengkapi) |
-| Halaman Kelola Game | (Akan dilengkapi) |
-| Halaman Moderasi Ulasan | (Akan dilengkapi) |
-
-### 2. Perancangan Database
-
-- **Entity Relationship Diagram (ERD):** (Akan dilengkapi)
-- **Struktur Tabel Database:** (Akan dilengkapi)
-- **Relasi Antar-Tabel:** (Akan dilengkapi)
-- **Normalisasi Database:** (Akan dilengkapi)
-
-### 3. Pengujian Aplikasi
-
-Dokumentasi pengujian menggunakan metode Black-Box Testing.
-
-| No. | Fitur yang Diuji | Hasil |
-|---|---|---|
-| 1 | Registrasi | (Akan dilengkapi) |
-| 2 | Login dan Logout | (Akan dilengkapi) |
-| 3 | Pencarian Game | (Akan dilengkapi) |
-| 4 | Filter Genre | (Akan dilengkapi) |
-| 5 | Rating dan Ulasan | (Akan dilengkapi) |
-| 6 | CRUD Game | (Akan dilengkapi) |
-| 7 | CRUD Genre dan Platform | (Akan dilengkapi) |
-| 8 | Moderasi Ulasan | (Akan dilengkapi) |
-
-### 4. Dokumentasi Tambahan
-
-- **Use Case Diagram:** (Akan dilengkapi)
-- **Mockup / Rancangan UI:** (Akan dilengkapi)
-- **Struktur Kode Program:** (Akan dilengkapi)
-- **Dokumentasi Implementasi SDLC:** (Akan dilengkapi)
-=======
 | No. | Fitur yang Diuji | Hasil |
 |---|---|---|
 | 1 | Registrasi | [Registrasi Aplikasi](docs/tampilan_aplikasi/registrasi_aplikasi.png) |
@@ -361,7 +269,6 @@ Dokumentasi pengujian aplikasi menggunakan metode Black-Box Testing untuk memast
    - Pengujian setiap fitur yang telah dikembangkan.
 
    - Evaluasi dan perbaikan berdasarkan hasil pengujian.
->>>>>>> 0f71e59 (Update GameLog documentation and files)
 
 ## Pengembang
 
