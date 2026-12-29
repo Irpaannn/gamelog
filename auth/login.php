@@ -108,15 +108,7 @@ require_once __DIR__ . '/../includes/navbar.php';
       </p>
     </div>
 
-    <div class="text-center mt-3 small text-subtle">
-      <details>
-        <summary class="text-secondary" style="cursor: pointer;">Akun demo lokal</summary>
-        <div class="mt-2 p-2 rounded border border-secondary border-opacity-25 bg-black bg-opacity-25 text-start">
-          <div><strong class="text-light">Admin:</strong> <code>admin@gamelog.local</code> / <code>Admin123!</code></div>
-          <div><strong class="text-light">User:</strong> <code>andi@gamelog.local</code> / <code>User123!</code></div>
-        </div>
-      </details>
-    </div>
+
   </div>
 </main>
 
