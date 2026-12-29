@@ -146,7 +146,7 @@ Aspek pengujian meliputi:
 - CRUD data game, genre, dan platform.
 - Moderasi ulasan oleh admin.
 
-**Dokumen dan hasil pengujian lengkap:** [Laporan Dokumentasi](docs/laporan_dokumentasi.pdf)
+**Dokumen dan hasil pengujian lengkap:** [Laporan Dokumentasi](docs/laporan/laporan_dokumentasi.pdf)
 
 ## Dokumentasi
 
