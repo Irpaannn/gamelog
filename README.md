@@ -31,7 +31,7 @@ Melalui GameLog, pengguna dapat **menjelajahi** berbagai game, **mencari** game 
 | Bagian | Teknologi |
 |---|---|
 | Backend | PHP Native |
-| Database | MySQL |
+| Database | MariaDB |
 | Database Connection | PDO |
 | Web Server | Apache (XAMPP) |
 | Tampilan | HTML, CSS, Bootstrap |
@@ -46,7 +46,7 @@ Melalui GameLog, pengguna dapat **menjelajahi** berbagai game, **mencari** game 
 3. **Nyalakan Server**: aktifkan Apache dan MySQL melalui XAMPP Control Panel.
 4. **Buat Database**: buka phpMyAdmin melalui `http://localhost/phpmyadmin`.
 5. **Impor Database**: buat database bernama `gamelog_db`, lalu pilih menu Import dan masukkan file `database/gamelog_db.sql`.
-6. **Konfigurasi Database**: sesuaikan pengaturan koneksi database pada file konfigurasi di folder `config/` dengan pengaturan MySQL lokal.
+6. **Konfigurasi Database**: sesuaikan pengaturan koneksi database pada file konfigurasi di folder `config/` dengan konfigurasi MariaDB lokal, meliputi host, username, password, dan nama database.
 7. **Konfigurasi RAWG API**: Buat file `config/rawg.local.php` untuk menyimpan API Key RAWG milik sendiri.
 8. **Jalankan Website**: buka browser dan akses:
 
@@ -160,7 +160,7 @@ Bagian ini berisi dokumentasi proses perancangan, pengembangan, dan pengujian ap
 | 2 | Login | [Login](docs/tampilan_aplikasi/login_aplikasi.png) |
 | 3 | Halaman Utama | [Halaman Utama](docs/tampilan_aplikasi/halaman_utama.png) |
 | 4 | Katalog dan Pencarian Game | [Katalog Game](docs/tampilan_aplikasi/katalog_game.png) |
-| 5 | Detail Game dan Ulasan | [Halaman Utama](docs/tampilan_aplikasi/halaman_game.png) , [Ulasan](docs/tampilan_aplikasi/ulasan_game.png) |
+| 5 | Detail Game dan Ulasan | [Halaman Game](docs/tampilan_aplikasi/halaman_game.png) , [Ulasan](docs/tampilan_aplikasi/ulasan_game.png) |
 | 6 | Profil dan Pengaturan Akun | [Profil](docs/tampilan_aplikasi/profil_pengguna.png) , [Pengaturan](docs/tampilan_aplikasi/pengaturan_akun.png) |
 | 7 | Riwayat Ulasan | [Riwayat.png](docs/tampilan_aplikasi/riwayat_ulasan.png) |
 | 8 | Dashboard Admin | [Dashboard Admin](docs/tampilan_aplikasi/dashboard_admin.png) |
@@ -246,7 +246,7 @@ Dokumentasi pengujian aplikasi menggunakan metode Black-Box Testing untuk memast
 
 ### 4. Dokumentasi Tambahan
 
-- **Diagram Yang Dipakai:**
+- **Diagram Yang Digunakan:**
 
   | No. | Jenis Diagram | Dokumentasi |
   |---|---|---|
